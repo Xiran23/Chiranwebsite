@@ -3,7 +3,7 @@
 Welcome to my personal portfolio! This is a modern, multilingual web application built with **React** and **Vite**, showcasing my journey as a developer, designer, and 3D artist.
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/your-id/deploy-status)](https://chiranrajthapa.netlify.app/)
-*(Note: Replace with your actual Netlify badge link if desired)*
+
 
 ## ✨ Features
 
